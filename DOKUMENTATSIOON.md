@@ -1,6 +1,7 @@
 Rakendust võivad kasutada igaüks kel vähegi huvi selle vastu on, kuid eelkõige on sellest huvitatud nooremad lapsed ehk siis rohkem nendele. Trips-traps-trulli mängu eesmärk on on seada ühesugused kujundid horisontaalsele, vertikaalsele või diagonaalsele reale. Mängijad asetavad kordamööda X või O kujundeid mängulauale, püüdes saada kolm ühesugust kujundit ühte ritta.
 
-> @Override
+>
+@Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_board);
