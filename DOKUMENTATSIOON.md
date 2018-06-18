@@ -2,11 +2,7 @@ Rakendust võivad kasutada igaüks kel vähegi huvi selle vastu on, kuid eelkõi
 
 `
 
- @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_board);
-
+ 
         size = Integer.parseInt(getString(R.string.size_of_board));
         board = new char [size][size];
         mainBoard = (TableLayout) findViewById(R.id.mainBoard);
