@@ -2,7 +2,7 @@ Rakendust võivad kasutada igaüks kel vähegi huvi selle vastu on, kuid eelkõi
 
 `
 
-@Override
+ @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_board);
@@ -21,4 +21,4 @@ Rakendust võivad kasutada igaüks kel vähegi huvi selle vastu on, kuid eelkõi
                 TextView tv = (TextView) row.getChildAt(j);
                 tv.setText(R.string.none);
                 tv.setOnClickListener(Move(i, j, tv));
-            }```
+            }`
