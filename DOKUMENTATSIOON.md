@@ -4,7 +4,7 @@ Rakendust võivad kasutada igaüks kel vähegi huvi selle vastu on, kuid eelkõi
 
 
   
-    private int size; // # Muutuja size
+    private int size; // # Muutuja size # 
     TableLayout mainBoard; // # mainBoard muutuja
     TextView tv_turn; // tv_turn muutuja
     char [][] board; // Laua muutuja
